@@ -1,0 +1,4 @@
+Model,Accuracy
+Logistic Regression,0.8777777777777778
+k-NN (k=3),0.8666666666666667
+Decision Tree,0.7555555555555555
